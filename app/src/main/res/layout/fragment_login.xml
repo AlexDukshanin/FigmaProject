@@ -22,7 +22,7 @@
             android:layout_marginStart="-28dp"
             android:layout_marginTop="-279dp" />
 
-        <!-- Заголовок -->
+
         <TextView
             android:id="@+id/title_text"
             android:layout_width="0dp"
