@@ -11,7 +11,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content">
 
-        <!-- Arc фон - опущен на 28dp -->
+
         <ImageView
             android:id="@+id/imageView7"
             android:layout_width="418dp"
@@ -37,7 +37,7 @@
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent" />
 
-        <!-- Аватар - поднят на 28dp -->
+
         <ImageView
             android:id="@+id/imageView2"
             android:layout_width="270dp"
@@ -48,7 +48,7 @@
             android:layout_marginTop="10dp"
             app:srcCompat="@drawable/avatar" />
 
-        <!-- Контейнер для полей ввода по центру -->
+
         <LinearLayout
             android:id="@+id/input_container"
             android:layout_width="0dp"
@@ -62,7 +62,7 @@
             app:layout_constraintVertical_chainStyle="packed"
             android:layout_marginTop="40dp">
 
-            <!-- Поле Email -->
+
             <com.google.android.material.textfield.TextInputLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -85,7 +85,7 @@
 
             </com.google.android.material.textfield.TextInputLayout>
 
-            <!-- Поле Password -->
+
             <com.google.android.material.textfield.TextInputLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -108,7 +108,7 @@
 
             </com.google.android.material.textfield.TextInputLayout>
 
-            <!-- Кнопка Forgot Password справа -->
+
             <TextView
                 android:id="@+id/forgot_password"
                 android:layout_width="wrap_content"
@@ -125,7 +125,7 @@
 
         </LinearLayout>
 
-        <!-- Кнопка Login -->
+
         <Button
             android:id="@+id/login_button"
             android:layout_width="0dp"
@@ -144,7 +144,7 @@
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@+id/input_container" />
 
-        <!-- Текст "- or -" -->
+
         <TextView
             android:id="@+id/or_text"
             android:layout_width="wrap_content"
@@ -158,7 +158,7 @@
             app:layout_constraintStart_toStartOf="parent"
             android:layout_marginBottom="20dp" />
 
-        <!-- Контейнер для иконок соцсетей -->
+
         <LinearLayout
             android:id="@+id/social_icons_container"
             android:layout_width="wrap_content"
@@ -170,7 +170,7 @@
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent">
 
-            <!-- Иконка Google -->
+
             <ImageView
                 android:id="@+id/icon_google"
                 android:layout_width="42dp"
@@ -178,7 +178,7 @@
                 android:layout_marginEnd="30dp"
                 app:srcCompat="@drawable/icon_google" />
 
-            <!-- Иконка Telegram -->
+
             <ImageView
                 android:id="@+id/icon_telegram"
                 android:layout_width="42dp"
@@ -186,7 +186,7 @@
                 android:layout_marginEnd="30dp"
                 app:srcCompat="@drawable/icon_telegram" />
 
-            <!-- Иконка Apple -->
+
             <ImageView
                 android:id="@+id/icon_apple"
                 android:layout_width="40dp"
@@ -195,7 +195,7 @@
 
         </LinearLayout>
 
-        <!-- Блок с текстом внизу экрана -->
+
         <LinearLayout
             android:id="@+id/bottom_text_container"
             android:layout_width="wrap_content"

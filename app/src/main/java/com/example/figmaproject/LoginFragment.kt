@@ -25,20 +25,20 @@ class LoginFragment : Fragment() {
         val emailInput = view.findViewById<EditText>(R.id.email_input)
         val passwordInput = view.findViewById<EditText>(R.id.password_input)
 
-        // Обработчик для кнопки Login
+
         view.findViewById<Button>(R.id.login_button).setOnClickListener {
             val email = emailInput.text.toString()
             val password = passwordInput.text.toString()
-            // Логика входа
+
         }
 
-        // Обработчик для кнопки Forgot Password
+
         view.findViewById<TextView>(R.id.forgot_password).setOnClickListener {
-            // Логика восстановления пароля
+
             showMessage("Forgot Password clicked")
         }
 
-        // Обработчик для текста Sign Up
+
         view.findViewById<TextView>(R.id.text_sign_up).setOnClickListener {
             (parentFragment as? AuthFragment)?.showRegisterFragment()
         }

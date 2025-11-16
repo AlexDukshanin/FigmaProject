@@ -24,9 +24,9 @@ class RegisterFragment : Fragment() {
             (parentFragment as? AuthFragment)?.showLoginFragment()
         }
 
-        // Здесь можно добавить обработчики для кнопки регистрации и полей ввода
+
         view.findViewById<Button>(R.id.register_button).setOnClickListener {
-            // Логика регистрации
+
         }
     }
 }

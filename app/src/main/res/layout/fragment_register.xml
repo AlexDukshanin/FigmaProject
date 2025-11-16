@@ -11,7 +11,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content">
 
-        <!-- Arc фон -->
+
         <ImageView
             android:id="@+id/arc_background"
             android:layout_width="418dp"
@@ -22,7 +22,7 @@
             android:layout_marginStart="-28dp"
             android:layout_marginTop="-279dp" />
 
-        <!-- Заголовок (под аватаром) -->
+
         <TextView
             android:id="@+id/title_text"
             android:layout_width="0dp"
@@ -37,17 +37,15 @@
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent" />
 
-        <!-- Аватар (поверх фона и текста) -->
 
-        <!-- Контейнер для полей ввода -->
 
         <ImageView
             android:id="@+id/avatar_image"
-            android:layout_width="302dp"
-            android:layout_height="316dp"
-            android:layout_marginTop="40dp"
+            android:layout_width="344dp"
+            android:layout_height="372dp"
+            android:layout_marginTop="16dp"
             app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintHorizontal_bias="0.491"
+            app:layout_constraintHorizontal_bias="1.0"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent"
             app:srcCompat="@drawable/avatartwo" />
@@ -63,7 +61,7 @@
             app:layout_constraintTop_toBottomOf="@+id/avatar_image"
             android:layout_marginTop="40dp">
 
-            <!-- Поле Full Name -->
+
             <com.google.android.material.textfield.TextInputLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -85,7 +83,7 @@
 
             </com.google.android.material.textfield.TextInputLayout>
 
-            <!-- Поле Email -->
+
             <com.google.android.material.textfield.TextInputLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -108,7 +106,7 @@
 
             </com.google.android.material.textfield.TextInputLayout>
 
-            <!-- Поле Password -->
+
             <com.google.android.material.textfield.TextInputLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -133,7 +131,7 @@
 
         </LinearLayout>
 
-        <!-- Кнопка регистрации -->
+
         <Button
             android:id="@+id/register_button"
             android:layout_width="0dp"
@@ -151,7 +149,7 @@
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@+id/input_container" />
 
-        <!-- Блок с текстом внизу экрана -->
+
         <LinearLayout
             android:id="@+id/bottom_text_container"
             android:layout_width="wrap_content"
